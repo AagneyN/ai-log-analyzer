@@ -1,0 +1,5 @@
+INFO 2024-11-02 11:00:01 Application started
+WARNING 2024-11-02 11:02:45 Memory usage high (85%)
+ERROR 2024-11-02 11:03:30 Database connection lost
+CRITICAL 2024-11-02 11:04:10 Out of memory error
+CRITICAL 2024-11-02 11:04:15 Application crashed

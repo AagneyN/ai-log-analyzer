@@ -1,0 +1,5 @@
+DEBUG 2024-11-02 13:00:01 Debugging enabled
+TRACE 2024-11-02 13:00:05 Trace message
+INFO 2024-11-02 13:01:00 Normal operation
+NOTICE 2024-11-02 13:02:00 Informational notice
+ERROR 2024-11-02 13:03:30 Unexpected shutdown

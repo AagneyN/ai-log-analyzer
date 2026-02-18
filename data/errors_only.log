@@ -1,0 +1,5 @@
+INFO 2024-11-02 10:00:01 Application started
+ERROR 2024-11-02 10:05:22 Database connection timeout
+ERROR 2024-11-02 10:05:30 Failed to fetch user data
+ERROR 2024-11-02 10:06:15 Query execution failed
+INFO 2024-11-02 10:07:00 Retrying database connection
